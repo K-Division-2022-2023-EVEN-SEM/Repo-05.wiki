@@ -5,4 +5,4 @@
 |Girish M Kappannavar | 01fe22bcs142 | 01fe22bcs142@kletech.ac.in | 6360296568 | 1122|
 |Yallavva Pujar | 01fe22bcs148 | 01fe22bcs148@kletech.ac.in | 9481311862 | 1127|
 |Shreya Ptil | 01fe22bei042 | 01fe22bei042@kletect.ac.in | 8660919166 | 1167|
-|vishwas puranikamath | 01fe22bei027 | 01fe22bei027@kletect.ac.in | 7411060372 | 1170|
+|Vishwas Puranikamath | 01fe22bei027 | 01fe22bei027@kletect.ac.in | 7411060372 | 1170|
