@@ -15,3 +15,7 @@
 |12 |   | notify the task completion|
 |13 |   | Stop after distribution|
 |14 |   | display the no of cards|
+
+
+![image](https://user-images.githubusercontent.com/131238270/235884824-3e09fc72-9611-41d8-b942-e6fd0852cf62.png)
+
